@@ -11,6 +11,11 @@
 \usepackage{framed}
 \usepackage{hyperref}
 \usepackage{amssymb}
+\usepackage{cancel}
+\usepackage{esint}
+\usepackage{mhchem}
+\usepackage{gensymb}
+\usepackage{mathrsfs}
 \bibliographystyle{abbrvnat}
 
 % Make list items more compact
@@ -25,6 +30,10 @@
   citecolor={black},
   urlcolor={black}
 }
+
+% Partially-support physical units typesetting
+% by ab(using) mhchem's \ce command
+\let\pu\ce
 
 % Style quotes
 \definecolor{darkblue}{rgb}{0.0, 0.0, 0.55}

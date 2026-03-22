@@ -1,4 +1,4 @@
-myst: v1
+lsmyst: v1
 title: Plain LaTeX Book
 description: A plain latex book theme
 version: '1.0.0'
@@ -49,3 +49,8 @@ packages:
   - xcolor
   - changepage
   - amssymb
+  - cancel
+  - esint
+  - mhchem
+  - gensymb
+  - mathrsfs
